@@ -663,7 +663,7 @@ export default function StudioTapes() {
               {activeTape.subtitle}
             </span>
           )}
-          <span className="sr-only"> — {t(ui.studioTapes.openAction)}</span>
+          <span className="sr-only">, {t(ui.studioTapes.openAction)}</span>
         </button>
       </div>
 

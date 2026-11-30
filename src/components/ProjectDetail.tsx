@@ -552,7 +552,7 @@ export default function ProjectDetail() {
                     {!failed && (
                       <img
                         src={src}
-                        alt={`${projectData.title} — ${String(n).padStart(2, '0')}`}
+                        alt={`${projectData.title}, ${String(n).padStart(2, '0')}`}
                         width={640}
                         height={480}
                         className="absolute inset-0 w-full h-full object-cover object-top"
@@ -571,7 +571,7 @@ export default function ProjectDetail() {
                       <div className="text-center space-y-2 pointer-events-none">
                         <FolderKanban size={24} className="text-[#1a1a1a]/15 mx-auto" />
                         <p className="font-mono text-[10px] text-[#1a1a1a]/20 uppercase tracking-wider">
-                          {projectData.title} — {String(n).padStart(2, '0')}
+                          {projectData.title}, {String(n).padStart(2, '0')}
                         </p>
                       </div>
                     )}
@@ -594,7 +594,7 @@ export default function ProjectDetail() {
           onClick={() => setLightboxIndex(null)}
           role="dialog"
           aria-modal="true"
-          aria-label={`${projectData.title} — ${lightboxIndex + 1} / ${totalImages}`}
+          aria-label={`${projectData.title}, ${lightboxIndex + 1} / ${totalImages}`}
         >
           <button
             type="button"
@@ -620,7 +620,7 @@ export default function ProjectDetail() {
 
           <img
             src={images[lightboxIndex]}
-            alt={`${projectData.title} — ${String(lightboxIndex + 1).padStart(2, '0')}`}
+            alt={`${projectData.title}, ${String(lightboxIndex + 1).padStart(2, '0')}`}
             width={1200}
             height={900}
             className="max-w-[90vw] max-h-[85vh] object-contain rounded-sm shadow-2xl"
@@ -662,7 +662,7 @@ export default function ProjectDetail() {
           {t(ui.projectDetail.back)}
         </button>
         <span className="font-mono text-xs text-[#666]">
-          {t(ui.projectDetail.footer)} {projectData.year} — SFV Catamarca, Catamarca
+          {t(ui.projectDetail.footer)} {projectData.year}. SFV Catamarca, Catamarca
         </span>
       </div>
     </motion.article>

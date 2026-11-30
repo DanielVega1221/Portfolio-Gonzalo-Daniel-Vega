@@ -73,7 +73,7 @@ export default function Home() {
                 </span>
               </div>
 
-              <h1 className="sr-only">{profile.name} — Full Stack Developer</h1>
+              <h1 className="sr-only">{profile.name}, Full Stack Developer</h1>
 
               <h2 className="text-serif text-4xl sm:text-5xl md:text-6xl font-light leading-[1.05] text-[#1a1a1a] tracking-tight pr-4">
                 {t(ui.home.heroTitle)}

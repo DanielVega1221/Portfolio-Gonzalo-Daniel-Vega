@@ -102,19 +102,19 @@ export const ui = {
     available: { es: 'Disponible para incorporarme', en: 'Available to join a team' },
     remote: {
       es: 'REMOTO LATAM / INTERNACIONAL',
-      en: 'REMOTE — LATAM / INTERNATIONAL',
+      en: 'REMOTE LATAM / INTERNATIONAL',
     },
     timezone: { es: 'GMT-3 (ARGENTINA)', en: 'GMT-3 (ARGENTINA)' },
     workingEnglish: { es: 'INGLÉS DE TRABAJO', en: 'WORKING ENGLISH' },
     experienceText: {
-      es: 'UXnicorp — 2024 al presente — 5 clientes reales. Full Stack Developer.',
-      en: 'UXnicorp — 2024 to present — 5 real clients. Full Stack Developer.',
+      es: 'UXnicorp. 2024 al presente. 5 clientes reales. Full Stack Developer.',
+      en: 'UXnicorp. 2024 to present. 5 real clients. Full Stack Developer.',
     },
   },
 
   // ── About ──
   about: {
-    chapter: { es: 'CAPÍTULO IV — PERFIL INTERNO', en: 'CHAPTER IV — INTERNAL PROFILE' },
+    chapter: { es: 'CAPÍTULO IV. PERFIL INTERNO', en: 'CHAPTER IV. INTERNAL PROFILE' },
     headline: {
       es: `No me interesa ser el que "sabe más". Me interesa ser el que entiende mejor el problema.`,
       en: `I'm not interested in being the one who "knows the most." I'm interested in being the one who best understands the problem.`,
@@ -183,12 +183,12 @@ export const ui = {
     section01Leads: { es: 'Busco leads y vendo.', en: 'I find leads and sell.' },
     section01LeadsText: {
       es: 'Identifico negocios que podrían beneficiarse de lo que hacemos, los contacto, les explico qué ofrecemos y por qué les puede servir. Aprendí a escuchar, a entender qué necesita cada uno y a ofrecer soluciones que tengan sentido, no a vender por vender.',
-      en: 'I identify businesses that could benefit from what we do, contact them, explain what we offer and why it can help them. I learned to listen, to understand what each one needs, and to offer solutions that make sense — not to sell for the sake of selling.',
+      en: 'I identify businesses that could benefit from what we do, contact them, explain what we offer and why it can help them. I learned to listen, to understand what each one needs, and to offer solutions that make sense, not to sell for the sake of selling.',
     },
     section01Team: { es: 'Gestiono el equipo.', en: 'I manage the team.' },
     section01TeamText: {
       es: 'Coordino tareas, defino prioridades, me aseguro de que todos sepamos qué hay que hacer y para cuándo. Cuando algo se traba, lo destrabo. No es un rol formal de liderazgo, es lo que pasa cuando te importa que las cosas salgan bien.',
-      en: "I coordinate tasks, define priorities, make sure we all know what needs to be done and by when. When something gets stuck, I unstick it. It's not a formal leadership role — it's what happens when you care that things turn out well.",
+      en: "I coordinate tasks, define priorities, make sure we all know what needs to be done and by when. When something gets stuck, I unstick it. It's not a formal leadership role. It's what happens when you care that things turn out well.",
     },
     section01Close: {
       es: 'En UXnicorp no aprendí a ser "un desarrollador". Aprendí a estar presente en cada parte del proceso. A no decir "eso no me toca". A querer que al proyecto le vaya bien, de verdad. Porque cuando algo te importa, no te fijás en qué dice tu puesto. Te fijás en qué necesita el proyecto.',
@@ -275,7 +275,7 @@ export const ui = {
 
   // ── Contact ──
   contact: {
-    chapter: { es: 'CAPÍTULO V — CONTACTO', en: 'CHAPTER V — CONTACT' },
+    chapter: { es: 'CAPÍTULO V. CONTACTO', en: 'CHAPTER V. CONTACT' },
     title: { es: 'Hablemos.', en: "Let's talk." },
     desc: {
       es: 'Elegí por dónde arrancamos. Leo todo personalmente.',
@@ -307,8 +307,8 @@ export const ui = {
       en: 'Have a project in mind?',
     },
     freelancerDesc: {
-      es: 'Contame qué querés resolver y qué resultado esperás. Respondo en 24–48 hs hábiles.',
-      en: 'Tell me what you need to solve and the outcome you expect. I reply within 24–48 business hours.',
+      es: 'Contame qué querés resolver y qué resultado esperás. Respondo en 24 a 48 hs hábiles.',
+      en: 'Tell me what you need to solve and the outcome you expect. I reply within 24 to 48 business hours.',
     },
     reasonLabel: { es: 'Quiero escribir porque:', en: 'I want to write because:' },
     // `key` es estable y es lo que viaja al servidor: el backend decide qué
@@ -394,7 +394,7 @@ export const ui = {
 
   // ── Portfolio ──
   portfolio: {
-    chapter: { es: 'CAPÍTULO II — ARCHIVOS Y PROYECTOS', en: 'CHAPTER II — FILES & PROJECTS' },
+    chapter: { es: 'CAPÍTULO II. ARCHIVOS Y PROYECTOS', en: 'CHAPTER II. FILES & PROJECTS' },
     title: { es: 'Registro de Proyectos', en: 'Project Log' },
     desc: {
       es: 'No todos los proyectos nacen del mismo lugar. Algunos surgen de la curiosidad. Otros de problemas reales. Y otros de cosas que necesitaba resolver para mí. Los separo así porque cada uno muestra una forma distinta de pensar.',
@@ -458,7 +458,7 @@ export const ui = {
     },
     tacticsSub: {
       es: 'Construir software a medida requiere evaluar escenarios honestamente. Ninguna arquitectura es perfecta, cada decisión tiene un precio:',
-      en: 'Building custom software requires honestly evaluating scenarios. No architecture is perfect — every decision has a price:',
+      en: 'Building custom software requires honestly evaluating scenarios. No architecture is perfect. Every decision has a price:',
     },
     option: { es: 'OPCIÓN', en: 'OPTION' },
     determination: { es: 'DETERMINACIÓN', en: 'DETERMINATION' },
@@ -490,7 +490,7 @@ export const ui = {
     amplify: { es: 'Ampliar', en: 'Enlarge' },
     criteria: { es: 'CRITERIO DEL SOFTWARE', en: 'SOFTWARE JUDGMENT' },
     register: { es: 'REGISTRO: G.D.V. // ARCH-', en: 'RECORD: G.D.V. // ARCH-' },
-    footer: { es: 'Gonzalo Daniel Vega —', en: 'Gonzalo Daniel Vega —' },
+    footer: { es: 'Gonzalo Daniel Vega', en: 'Gonzalo Daniel Vega' },
     notFound: { es: 'Proyecto no encontrado.', en: 'Project not found.' },
     sectionContext: { es: '01 / CONTEXTO', en: '01 / CONTEXT' },
     sectionInvestigation: { es: '02 / INVESTIGACIÓN', en: '02 / RESEARCH' },
@@ -523,7 +523,7 @@ export const ui = {
       en: 'Analog collection of moods and creative processes // G.D.V.',
     },
     player: { es: 'REPRODUCTOR ANALÓGICO', en: 'ANALOG PLAYER' },
-    noFile: { es: '⚠ Archivo no encontrado — simulando', en: '⚠ File not found — simulating' },
+    noFile: { es: '⚠ Archivo no encontrado. Simulando', en: '⚠ File not found. Simulating' },
     openAction: { es: 'Abrir Studio Tapes', en: 'Open Studio Tapes' },
     playBtn: { es: 'Play', en: 'Play' },
     pauseBtn: { es: 'Pause', en: 'Pause' },
@@ -571,7 +571,7 @@ export const ui = {
 
   // ── Estanque Zen (/zen): juguete interactivo, no un caso de estudio ──
   zen: {
-    chapter: { es: 'APÉNDICE — UN DESCANSO', en: 'APPENDIX — A BREATHER' },
+    chapter: { es: 'APÉNDICE. UN DESCANSO', en: 'APPENDIX. A BREATHER' },
     title: {
       es: 'Un estanque para bajar el ritmo',
       en: 'A pond to slow down',
@@ -590,16 +590,16 @@ export const ui = {
       en: 'Once hooked, hold to raise the green zone and release to lower it: the koi moves on its own and the catch advances while it stays covered.',
     },
     control4: {
-      es: 'Pescá las 4 variedades de Koi: cada patrón —tranquilo, ondulante, ascendente o juguetón— se siente distinto en la barra.',
-      en: 'Catch all 4 koi varieties: each pattern —calm, wavy, rising or playful— feels different on the bar.',
+      es: 'Pescá las 4 variedades de Koi: cada patrón tranquilo, ondulante, ascendente o juguetón se siente distinto en la barra.',
+      en: 'Catch all 4 koi varieties: each pattern calm, wavy, rising or playful feels different on the bar.',
     },
     valuesTitle: {
       es: 'CUÁNTO VALE CADA KOI',
       en: 'WHAT EACH KOI IS WORTH',
     },
     keyboard: {
-      es: 'En teclado: barra espaciadora, Flecha arriba o W para lanzar y clavar; mantené para subir la zona verde.',
-      en: 'On keyboard: spacebar, Up arrow or W to cast and set the hook; hold to raise the green zone.',
+      es: 'En teclado: barra espaciadora, Flecha arriba o W para lanzar y clavar. Mantené para subir la zona verde.',
+      en: 'On keyboard: spacebar, Up arrow or W to cast and set the hook. Hold to raise the green zone.',
     },
     pondLabel: { es: 'Estanque de Koi interactivo', en: 'Interactive koi pond' },
     backProjects: { es: 'Ver proyectos', en: 'View projects' },
@@ -707,7 +707,7 @@ export const ui = {
 
   // ── Journal ──
   journal: {
-    chapter: { es: 'CAPÍTULO III — NOTAS DE CAMPO', en: 'CHAPTER III — FIELD NOTES' },
+    chapter: { es: 'CAPÍTULO III. NOTAS DE CAMPO', en: 'CHAPTER III. FIELD NOTES' },
     title: { es: 'Notas de Campo & Ensayos', en: 'Field Notes & Essays' },
     desc: {
       es: 'Una compilación de reflexiones técnicas honestas, análisis heurísticos y aprendizajes sobre arquitectura de software, experiencia de usuario habitable y dirección de arte digital.',
@@ -735,7 +735,7 @@ export const ui = {
       es: '"El software más valioso no es el más sofisticado, sino aquel que modela con absoluta honestidad la realidad de quien lo opera."',
       en: '"The most valuable software is not the most sophisticated, but the one that models with absolute honesty the reality of those who operate it."',
     },
-    fieldNotebook: { es: 'CUADERNO DE CAMPO — 2026', en: 'FIELD NOTEBOOK — 2026' },
+    fieldNotebook: { es: 'CUADERNO DE CAMPO 2026', en: 'FIELD NOTEBOOK 2026' },
   },
 
   // ── Not Found ──

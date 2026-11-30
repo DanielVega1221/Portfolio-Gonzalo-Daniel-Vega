@@ -126,8 +126,8 @@ const COPY: Record<ReasonKey, Variant> = {
   },
   hiring: {
     subject: {
-      es: 'Gracias por escribir — respondo en 48 h',
-      en: 'Thanks for writing — I reply within 48 h',
+      es: 'Gracias por escribir. Respondo en 48 h',
+      en: 'Thanks for writing. I reply within 48 h',
     },
     preheader: {
       es: 'Me interesa saber qué estás buscando.',
@@ -139,8 +139,8 @@ const COPY: Record<ReasonKey, Variant> = {
         en: 'I read everything personally, no filters and no application forms.',
       },
       {
-        es: 'Diseño y desarrollo productos web de punta a punta. En cada proyecto documento las decisiones: qué se resolvió, qué se descartó y por qué. Es lo primero que muestro cuando entro a un equipo, porque se nota rápido si alguien puede explicar sus propios trade-offs.',
-        en: 'I design and build web products end to end. On every project I document the decisions: what got solved, what got dropped, and why. That is the first thing I show when I join a team, because it shows quickly whether someone can explain their own trade-offs.',
+        es: 'Diseño y desarrollo productos web de punta a punta. En cada proyecto documento las decisiones: qué se resolvió, qué se descartó y por qué. Es lo primero que muestro cuando entro a un equipo, porque se nota rápido si alguien puede explicar sus propios tradeoffs.',
+        en: 'I design and build web products end to end. On every project I document the decisions: what got solved, what got dropped, and why. That is the first thing I show when I join a team, because it shows quickly whether someone can explain their own tradeoffs.',
       },
       {
         // El plazo ya está en el asunto: acá solo va lo que le sirve al lector.
@@ -539,7 +539,7 @@ export function buildNotification(input: NotificationInput): BuiltMail {
   const plainName = normalizeNewlines(name).trim();
   const plainMessage = normalizeNewlines(message);
   const safeMessage = escapeHtml(message).replace(/\n/g, '<br>');
-  const subject = `[Portfolio] ${REASON_LABEL[reason][lang]} — ${plainName}`;
+  const subject = `[Portfolio] ${REASON_LABEL[reason][lang]}, ${plainName}`;
   const label = reasonLabel || REASON_LABEL[reason][lang];
 
   // Botón "Responder ahora": antes solo prellenaba el asunto y el cliente abría
@@ -622,7 +622,7 @@ export function buildNotification(input: NotificationInput): BuiltMail {
 
   return {
     subject,
-    html: documentShell(lang, subject, `${NOTIF_LABELS.visitor[lang]} — ${plainName}`, body, ''),
+    html: documentShell(lang, subject, `${NOTIF_LABELS.visitor[lang]}, ${plainName}`, body, ''),
     text,
   };
 }

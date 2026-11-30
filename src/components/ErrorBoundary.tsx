@@ -47,7 +47,7 @@ export default class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBo
             <p className="text-sm text-[#555] font-light">
               {en
                 ? `An unexpected error interrupted the page. Reloading usually fixes it, and you can also email ${profile.email} if it keeps happening.`
-                : `Un error inesperado interrumpió la página. Recargar suele resolverlo; si sigue pasando podés escribir a ${profile.email}.`}
+                : `Un error inesperado interrumpió la página. Recargar suele resolverlo. Si sigue pasando podés escribir a ${profile.email}.`}
             </p>
             <button
               type="button"

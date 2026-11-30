@@ -64,7 +64,7 @@ const sortedNewestFirst = [...journalEntries].sort(
 
 /**
  * Numeracion de cuaderno. Antes era el literal "CUADERNO No. 01" en las cuatro
- * notas, y "CUADERNO DE CAMPO — 2026" en el pie, aunque una nota es de 2025.
+ * notas, y "CUADERNO DE CAMPO 2026" en el pie, aunque una nota es de 2025.
  * Ahora sale del orden real: la mas antigua es 001.
  */
 export function notebookNumber(entryId: string): string {
@@ -75,5 +75,5 @@ export function notebookNumber(entryId: string): string {
 
 export function fieldNotebookLabel(entry: JournalEntry, lang: Lang): string {
   const year = parseIsoDate(entry.date).getUTCFullYear();
-  return lang === 'en' ? `FIELD NOTEBOOK — ${year}` : `CUADERNO DE CAMPO — ${year}`;
+  return lang === 'en' ? `FIELD NOTEBOOK ${year}` : `CUADERNO DE CAMPO ${year}`;
 }

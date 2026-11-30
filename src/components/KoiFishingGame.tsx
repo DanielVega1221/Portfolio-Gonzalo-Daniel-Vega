@@ -1694,7 +1694,7 @@ export default function KoiFishingGame({ className = '' }: KoiFishingGameProps) 
             <div className="flex items-center gap-1 sm:gap-1.5">
               {KOI_VARIETIES.map((v) => {
                 const found = hud.discoveredIds.includes(v.id);
-                const label = `${v.name} — ${
+                const label = `${v.name}, ${
                   found ? t(ui.zen.speciesFound) : t(ui.zen.speciesHidden)
                 }`;
                 return (

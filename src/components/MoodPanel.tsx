@@ -118,7 +118,7 @@ export default function MoodPanel() {
           <span className="font-mono text-[9px] md:text-[10px] tracking-widest text-[#1a1a1a] font-medium">
             {t(ui.mood.label)}
           </span>
-          <span className="sr-only"> — {t(ui.mood.ariaLabel)}</span>
+          <span className="sr-only">, {t(ui.mood.ariaLabel)}</span>
         </button>
       </div>
 

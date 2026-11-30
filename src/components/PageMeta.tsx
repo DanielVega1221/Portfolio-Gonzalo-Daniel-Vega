@@ -38,14 +38,14 @@ const SITE_PREVIEW_ALT: Record<Lang, string> = {
 const defaults: Record<string, { es: PageMetaInfo; en: PageMetaInfo }> = {
   '/': {
     es: {
-      title: 'Gonzalo Daniel Vega — Full Stack Developer',
+      title: 'Gonzalo Daniel Vega | Full Stack Developer',
       description:
         'Portfolio profesional. Full Stack Developer con criterio de producto. React, Next.js, TypeScript, Node.js. De Catamarca, Argentina.',
       ...SITE_PREVIEW,
       type: 'website',
     },
     en: {
-      title: 'Gonzalo Daniel Vega — Full Stack Developer',
+      title: 'Gonzalo Daniel Vega | Full Stack Developer',
       description:
         'Professional portfolio. Full Stack Developer with a product mindset. React, Next.js, TypeScript, Node.js. Working remotely from Catamarca, Argentina.',
       ...SITE_PREVIEW,
@@ -54,14 +54,14 @@ const defaults: Record<string, { es: PageMetaInfo; en: PageMetaInfo }> = {
   },
   '/proyectos': {
     es: {
-      title: 'Proyectos — Gonzalo Daniel Vega | Full Stack Developer',
+      title: 'Proyectos | Gonzalo Daniel Vega | Full Stack Developer',
       description:
         '15 proyectos de desarrollo web: demos conceptuales, herramientas, clientes reales. React, Next.js, Astro, Node.js, TypeScript, PostgreSQL.',
       ...SITE_PREVIEW,
       type: 'website',
     },
     en: {
-      title: 'Projects — Gonzalo Daniel Vega | Full Stack Developer',
+      title: 'Projects | Gonzalo Daniel Vega | Full Stack Developer',
       description:
         '15 web development projects: concept demos, tools, real clients. React, Next.js, Astro, Node.js, TypeScript, PostgreSQL.',
       ...SITE_PREVIEW,
@@ -70,14 +70,14 @@ const defaults: Record<string, { es: PageMetaInfo; en: PageMetaInfo }> = {
   },
   '/journal': {
     es: {
-      title: 'Journal — Gonzalo Daniel Vega | Notas de Campo',
+      title: 'Journal | Gonzalo Daniel Vega | Notas de Campo',
       description:
         'Notas de campo sobre desarrollo web, arquitectura de software, experiencia de usuario y criterio técnico.',
       ...SITE_PREVIEW,
       type: 'website',
     },
     en: {
-      title: 'Journal — Gonzalo Daniel Vega | Field Notes',
+      title: 'Journal | Gonzalo Daniel Vega | Field Notes',
       description:
         'Field notes on web development, software architecture, user experience, and technical judgment.',
       ...SITE_PREVIEW,
@@ -86,14 +86,14 @@ const defaults: Record<string, { es: PageMetaInfo; en: PageMetaInfo }> = {
   },
   '/sobre-mi': {
     es: {
-      title: 'Sobre mí — Gonzalo Daniel Vega | Full Stack Developer',
+      title: 'Sobre mí | Gonzalo Daniel Vega | Full Stack Developer',
       description:
         'Full Stack Developer. Estudiante de Ingeniería en Informática. UXnicorp. Catamarca, Argentina.',
       ...SITE_PREVIEW,
       type: 'website',
     },
     en: {
-      title: 'About me — Gonzalo Daniel Vega | Full Stack Developer',
+      title: 'About me | Gonzalo Daniel Vega | Full Stack Developer',
       description:
         'Full Stack Developer. Computer Engineering student. UXnicorp. Catamarca, Argentina.',
       ...SITE_PREVIEW,
@@ -102,14 +102,14 @@ const defaults: Record<string, { es: PageMetaInfo; en: PageMetaInfo }> = {
   },
   '/dialogo': {
     es: {
-      title: 'Contacto — Gonzalo Daniel Vega | Full Stack Developer',
+      title: 'Contacto | Gonzalo Daniel Vega | Full Stack Developer',
       description:
         'Escribime para charlar sobre tu proyecto, idea o problema técnico. Respondo personalmente.',
       ...SITE_PREVIEW,
       type: 'website',
     },
     en: {
-      title: 'Contact — Gonzalo Daniel Vega | Full Stack Developer',
+      title: 'Contact | Gonzalo Daniel Vega | Full Stack Developer',
       description:
         'Write to me to talk about your project, idea, or technical problem. I reply personally.',
       ...SITE_PREVIEW,
@@ -118,14 +118,14 @@ const defaults: Record<string, { es: PageMetaInfo; en: PageMetaInfo }> = {
   },
   '/zen': {
     es: {
-      title: 'Estanque Zen — Gonzalo Daniel Vega',
+      title: 'Estanque Zen | Gonzalo Daniel Vega',
       description:
         'Un estanque Koi interactivo en ASCII: un juguete de canvas sin librerías, hecho por Gonzalo Daniel Vega, Full Stack Developer remoto.',
       ...SITE_PREVIEW,
       type: 'website',
     },
     en: {
-      title: 'Zen Pond — Gonzalo Daniel Vega',
+      title: 'Zen Pond | Gonzalo Daniel Vega',
       description:
         'An interactive ASCII koi pond: a library-free canvas toy by Gonzalo Daniel Vega, remote Full Stack Developer.',
       ...SITE_PREVIEW,
@@ -171,7 +171,7 @@ function getMeta(pathname: string, lang: Lang): PageMetaInfo {
       const esProject = caseStudies.find((p) => p.id === id);
       const cover = esProject?.screenshot ?? (esProject?.url ? `/projects/${id}.jpg` : null);
       return {
-        title: `${project.title} — Gonzalo Daniel Vega`,
+        title: `${project.title} | Gonzalo Daniel Vega`,
         description: `${project.tagline} | ${project.tools.join(', ')}`,
         image: cover ? `${BASE_URL}${cover}` : SITE_PREVIEW.image,
         imageWidth: cover ? 1280 : SITE_PREVIEW.imageWidth,
@@ -190,7 +190,7 @@ function getMeta(pathname: string, lang: Lang): PageMetaInfo {
       const title = lang === 'en' && entry.titleEn ? entry.titleEn : entry.title;
       const description = lang === 'en' && entry.taglineEn ? entry.taglineEn : entry.tagline;
       return {
-        title: `${title} — Gonzalo Daniel Vega`,
+        title: `${title} | Gonzalo Daniel Vega`,
         description,
         image: SITE_PREVIEW.image,
         imageWidth: SITE_PREVIEW.imageWidth,

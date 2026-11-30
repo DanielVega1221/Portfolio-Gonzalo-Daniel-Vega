@@ -168,7 +168,7 @@ I still want to be good at this. I just stopped thinking I had to be exhausted t
       'My portfolio has demos nobody paid for and a booking system with payments that ended up with zero users. Here\'s what I learned about "finishing" a project.',
     content: `Casi todo el mundo te dice que un junior necesita muchos proyectos para que lo miren. Diez, veinte, cincuenta. Cuantos más, mejor.
 
-Yo tengo quince. Y cuatro de esos son demos conceptuales de arquitectura, interiorismo y un café que nadie me pidió ni pagó. Hay otra que es una plataforma de reservas con pagos de verdad, roles, bases de datos y un sistema de concurrencia que quedó muy bien armado. Esa tampoco tiene un solo usuario, porque el cliente se bajó por presupuesto antes del lanzamiento.
+Yo tengo quince. Y cuatro de esos son demos conceptuales de arquitectura, interiorismo y un café que nadie me pidió ni pagó. Hay otra que es una plataforma de reservas con pagos de verdad, roles, bases de datos y un sistema de concurrencia que quedó muy bien armado. Esa tampoco tiene un solo usuario. El cliente se bajó por presupuesto. El sistema quedó como demo funcional y nunca se entregó al estudio.
 
 Por un tiempo me obsesioné con eso. Sentía que quince no alcanzaba, que el número quedaba corto, que un recruiter iba a abrir la lista, ver demos lindas de arquitectura y preguntarse qué tenía que ver eso con la programación web.
 
@@ -192,15 +192,15 @@ Una demo está terminada cuando transmite el criterio que querías transmitir, n
 
 ### Los post-mortems cortos
 
-Cuatro de mis proyectos son demos conceptuales: BRÜNN, un estudio de arquitectura; LÜMEN, uno de interiorismo; MAREA, un café, bar y cocina; y STRØ, arquitectura de autor. Nadie las pidió. Ninguna tiene usuarios reales ni métricas de uso. Si contás proyectos para impresionar, son lastre.
+Cuatro de mis proyectos son demos conceptuales: BRÜNN, un estudio de arquitectura. LÜMEN, uno de interiorismo. MAREA, un café, bar y cocina. Y STRØ, arquitectura de autor. Nadie las pidió. Ninguna tiene usuarios reales ni métricas de uso. Si contás proyectos para impresionar, son lastre.
 
 Pero no son lastre. Son demos. Su objetivo era investigar un rubro, entender cómo piensa un estudio, aprender a transmitir criterio. Y ese objetivo lo cumplieron. MAREA incluso dejó a mitad de camino el concepto más fuerte que tenía, el del espacio que cambia según el horario. Lo dejé anotado en la ficha del proyecto, sin esconderlo. Eso es lo que hay que mirar de una demo: no la demo en sí, sino que yo sé exactamente hasta dónde llegué y por qué.
 
 El caso que más me enseñó es el que más se parece a un producto real. **Zabira** es una plataforma de reservas para un estudio de pilates: landing premium, dashboard con roles, reservas atómicas sobre una base de datos con concurrencia, membresías activadas por webhooks de Mercado Pago y autenticación con JWT. Es el sistema más completo que armé hasta acá.
 
-No tiene un solo usuario. El cliente se bajó por presupuesto antes del lanzamiento.
+No tiene un solo usuario. El cliente se bajó por presupuesto. Quedó como demo funcional y nunca se entregó.
 
-Hubo un momento en que me pregunté si esa plataforma había sido una pérdida de tiempo. Después lo vi distinto: el objetivo nunca fue operarla con ese cliente; el objetivo fue demostrar que podíamos construir algo así, y quedó demostrado. Aprendí a pensar la reserva de un turno como un momento de ansiedad para el cliente, a separar una landing que vende de un dashboard que opera, y a trabajar con concurrencia real. Hoy puedo explicarlo. Lo publiqué como una demo completa y pulida, no como un fracaso.
+Hubo un momento en que me pregunté si esa plataforma había sido una pérdida de tiempo. Después lo vi distinto: el objetivo nunca fue operarla con ese cliente. El objetivo fue demostrar que podíamos construir algo así, y quedó demostrado. Aprendí a pensar la reserva de un turno como un momento de ansiedad para el cliente, a separar una landing que vende de un dashboard que opera, y a trabajar con concurrencia real. Hoy puedo explicarlo. Lo publiqué como una demo completa y pulida, no como un fracaso.
 
 **DuckSale** es otra cosa: una demo de e-commerce que armamos para que un cliente potencial recorriera su tienda como si ya existiera, con carrito, cupones, checkout y panel de administración. No es un producto, es un arma de venta. Y **MyVisor** es un lector de Markdown que uso para mis propios apuntes. Lo usa una persona: yo. Y está perfecto así.
 
@@ -219,7 +219,7 @@ Si estás armando tu portfolio, dejá de hacerte la pregunta equivocada. No preg
 Y si mirás mi lista y ves demos que nadie pidió y un sistema completo sin usuarios, ahora sabés leerla. No son fracasos. Son, cada uno, exactamente lo que tenían que ser. El único proyecto que no se termina nunca es este journal: hoy publico esto, y mañana seguramente lo complete.`,
     contentEn: `Everyone tells you a junior needs lots of projects to get noticed. Ten, twenty, fifty. The more the better.
 
-I have fifteen. Four of them are conceptual demos of architecture, interior design and a café that nobody asked me for or paid for. Another one is a booking platform with real payments, roles, databases and a concurrency system that turned out really well built. That one doesn't have a single user either, because the client walked away over budget before launch.
+I have fifteen. Four of them are conceptual demos of architecture, interior design and a café that nobody asked me for or paid for. Another one is a booking platform with real payments, roles, databases and a concurrency system that turned out really well built. That one doesn't have a single user either. The client walked away over budget. The system stayed as a working demo and was never handed over to the studio.
 
 For a while I was obsessed with that. I felt fifteen wasn't enough, that the number fell short, that a recruiter would open the list, see pretty architecture demos and wonder what that had to do with web development.
 
@@ -243,15 +243,15 @@ A demo is finished when it communicates the judgment you wanted to communicate, 
 
 ### The short post-mortems
 
-Four of my projects are conceptual demos: BRÜNN, an architecture studio; LÜMEN, an interior design one; MAREA, a café, bar and kitchen; and STRØ, author architecture. Nobody asked for them. None of them has real users or usage metrics. If you're counting projects to impress, they're dead weight.
+Four of my projects are conceptual demos: BRÜNN, an architecture studio. LÜMEN, an interior design one. MAREA, a café, bar and kitchen. And STRØ, author architecture. Nobody asked for them. None of them has real users or usage metrics. If you're counting projects to impress, they're dead weight.
 
 But they're not dead weight. They're demos. Their goal was to research an industry, understand how a studio thinks, learn to communicate judgment. And they fulfilled that goal. MAREA even left halfway its strongest concept, the space that changes depending on the time of day. I wrote it down on the project's page, without hiding it. That's what you should look at in a demo: not the demo itself, but that I know exactly how far I got and why.
 
 The case that taught me the most is the one that looks most like a real product. **Zabira** is a booking platform for a pilates studio: premium landing, dashboard with roles, atomic bookings on a database with concurrency, memberships activated by Mercado Pago webhooks and JWT authentication. It's the most complete system I've built so far.
 
-It has zero users. The client walked away over budget before launch.
+It has zero users. The client walked away over budget. It stayed as a working demo and was never handed over.
 
-There was a moment when I wondered if that platform had been a waste of time. Then I saw it differently: the goal was never to run it with that client; the goal was to prove we could build something like it, and it was proven. I learned to think of booking a class as a moment of anxiety for the client, to separate a landing that sells from a dashboard that operates, and to work with real concurrency. Today I can explain it. I published it as a complete, polished demo, not as a failure.
+There was a moment when I wondered if that platform had been a waste of time. Then I saw it differently: the goal was never to run it with that client. The goal was to prove we could build something like it, and it was proven. I learned to think of booking a class as a moment of anxiety for the client, to separate a landing that sells from a dashboard that operates, and to work with real concurrency. Today I can explain it. I published it as a complete, polished demo, not as a failure.
 
 **DuckSale** is something else: an e-commerce demo we built so a potential client could walk through their store as if it already existed, with cart, coupons, checkout and an admin panel. It's not a product, it's a sales weapon. And **MyVisor** is a Markdown reader I use for my own notes. One person uses it: me. And it's perfect that way.
 
