@@ -42,7 +42,7 @@ const RESUME_DELAY_MS = 260;
 
 export default function Layout() {
   const location = useLocation();
-  const { lang, toggleLang } = useLanguage();
+  const { lang, setLang } = useLanguage();
   const t = useT();
   const { mode } = useMood();
 
@@ -188,14 +188,20 @@ export default function Layout() {
                 </Link>
               );
             })}
-            <button
-              type="button"
-              onClick={toggleLang}
+            {/* Enlace real (no un botón): los buscadores solo descubren la
+                versión en inglés si hay un <a href> que la apunte. */}
+            <Link
+              to={localizePath(
+                location.pathname + location.search + location.hash,
+                lang === 'es' ? 'en' : 'es'
+              )}
+              hrefLang={lang === 'es' ? 'en' : 'es'}
+              onClick={() => setLang(lang === 'es' ? 'en' : 'es')}
               className="font-mono text-xs uppercase tracking-wider text-[#555] hover:text-[#a84432] transition-colors cursor-pointer ml-2"
               aria-label={`${lang === 'es' ? 'EN' : 'ES'}, ${t(ui.nav.switchLang)}`}
             >
               {lang === 'es' ? 'EN' : 'ES'}
-            </button>
+            </Link>
           </nav>
         </div>
       </header>

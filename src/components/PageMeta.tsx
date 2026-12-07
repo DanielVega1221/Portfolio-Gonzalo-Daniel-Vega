@@ -45,7 +45,9 @@ const defaults: Record<string, { es: PageMetaInfo; en: PageMetaInfo }> = {
       type: 'website',
     },
     en: {
-      title: 'Gonzalo Daniel Vega | Full Stack Developer',
+      // Distinto del título en español a propósito: con el mismo título Google
+      // trataba /en como duplicada de la home y elegía / como canónica.
+      title: 'Gonzalo Daniel Vega | Remote Full Stack Developer',
       description:
         'Professional portfolio. Full Stack Developer with a product mindset. React, Next.js, TypeScript, Node.js. Working remotely from Catamarca, Argentina.',
       ...SITE_PREVIEW,

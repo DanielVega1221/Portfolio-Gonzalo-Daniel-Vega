@@ -1,34 +1,24 @@
-import { useCallback, useEffect, useRef, type ReactNode } from 'react';
-import { useLocation, useNavigate } from 'react-router-dom';
-import { LangContext, localizePath, type Lang } from './useLanguage';
-import { safeGet, safeSet } from '../lib/safeStorage';
+import { useCallback, type ReactNode } from 'react';
+import { useLocation } from 'react-router-dom';
+import { LangContext, type Lang } from './useLanguage';
+import { safeSet } from '../lib/safeStorage';
 
-function preferredLanguage(): Lang {
-  const saved = safeGet('lang');
-  if (saved === 'en' || saved === 'es') return saved;
-  const nav = navigator.language?.toLowerCase() || '';
-  return nav.startsWith('en') ? 'en' : 'es';
-}
-
+/**
+ * El idioma se deriva siempre de la URL, nunca de `navigator.language`.
+ *
+ * Antes, entrar a `/` con el navegador en inglés redirigía por JS a `/en`. Eso
+ * confundía a Google: el render de la home en español terminaba en `/en`, así
+ * que Search Console marcaba `/en` como duplicada y elegía `/` como canónica.
+ * El cambio de idioma ahora es un enlace real (ver Layout) y la preferencia se
+ * guarda recién cuando el usuario hace clic.
+ */
 export function LanguageProvider({ children }: { children: ReactNode }) {
   const location = useLocation();
-  const navigate = useNavigate();
   const lang: Lang = location.pathname.startsWith('/en') ? 'en' : 'es';
 
-  const redirectChecked = useRef(false);
-  useEffect(() => {
-    if (redirectChecked.current) return;
-    redirectChecked.current = true;
-    if (location.pathname === '/' && preferredLanguage() === 'en') {
-      navigate('/en', { replace: true });
-    }
-  }, [location.pathname, navigate]);
-
-  const toggleLang = useCallback(() => {
-    const next: Lang = lang === 'es' ? 'en' : 'es';
+  const setLang = useCallback((next: Lang) => {
     safeSet('lang', next);
-    navigate(localizePath(location.pathname + location.search + location.hash, next));
-  }, [lang, location.pathname, location.search, location.hash, navigate]);
+  }, []);
 
-  return <LangContext.Provider value={{ lang, toggleLang }}>{children}</LangContext.Provider>;
+  return <LangContext.Provider value={{ lang, setLang }}>{children}</LangContext.Provider>;
 }

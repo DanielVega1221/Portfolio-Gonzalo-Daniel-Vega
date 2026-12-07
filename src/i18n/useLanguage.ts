@@ -4,12 +4,12 @@ export type Lang = 'es' | 'en';
 
 export interface LangContextType {
   lang: Lang;
-  toggleLang: () => void;
+  setLang: (lang: Lang) => void;
 }
 
 export const LangContext = createContext<LangContextType>({
   lang: 'es',
-  toggleLang: () => {},
+  setLang: () => {},
 });
 
 export function useLanguage() {
